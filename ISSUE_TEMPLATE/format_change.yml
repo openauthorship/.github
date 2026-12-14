@@ -1,0 +1,27 @@
+name: Format change proposal
+description: Propose a change to the Open Writing Provenance Protocol.
+labels: [proposal]
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic records only. Real certificates can identify a person.
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Who needs this and why?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Synthetic example
+    validations:
+      required: true
+  - type: textarea
+    id: compat
+    attributes:
+      label: Effect on existing readers
+      description: Does the change break readers of profile 1.x? What do they return for the new record?
+    validations:
+      required: true
