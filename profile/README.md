@@ -6,7 +6,7 @@ Journal editors can check whether a manuscript matches a signed export receipt. 
 
 | Repository | What it is | License |
 | --- | --- | --- |
-| [provenance-spec](https://github.com/openauthorship/provenance-spec) | Open Writing Provenance Protocol: specification, JSON Schemas, test vectors and conformance cases | CC BY 4.0 |
+| [provenance-spec](https://github.com/openauthorship/provenance-spec) | Open Writing Provenance Protocol: specification, JSON Schemas, test vectors and conformance cases | CC BY 4.0, check scripts Apache-2.0 |
 | [verify](https://github.com/openauthorship/verify) | Node.js library and CLI for offline verification | Apache-2.0 |
 | [verify-python](https://github.com/openauthorship/verify-python) | Python implementation of the same checks | Apache-2.0 |
 

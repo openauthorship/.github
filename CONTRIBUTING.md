@@ -26,7 +26,7 @@ The maintainers review compatibility and privacy. We explain each decision in th
 
 ## Licensing
 
-By contributing, you agree that your contribution is licensed under the license of that repository: CC BY 4.0 for the specification, Apache-2.0 for the verifiers.
+By contributing, you agree that your contribution is licensed under the license of that repository: CC BY 4.0 for the specification, schemas and examples, Apache-2.0 for the verifiers and the check scripts in the specification repository.
 
 ## Conduct
 
